@@ -150,3 +150,15 @@ Not enough error checking is there for this feature yet, it needs to be added be
 
 #### Comments
 As I did not have a logic analyser or things like motors and servos during this summer, I could not test support for the IO pins of the Blue yet. As a result, the documentation has not been updated to include the pinouts for the Blue. This will be updated as soon as I test it properly.
+
+## Things to be implemented in the future
+
+[TBD]
+
+## Conclusion
+
+[TBD]
+
+## Resources
+
+[TBD]
