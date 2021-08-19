@@ -53,12 +53,100 @@ I have divided the list of contributions according to the pull requests I have s
 I have generalised the print functions in a later PR to enable them to print arithmetic or boolean expressions rather than only a single identifier
 
 ### 2. [add unit tests for all previously implemented features](https://github.com/VedantParanjape/simpPRU/pull/13)
-#### Merged on July 15th, 2021
+#### Merged on July 15, 2021
 
 #### Things Added
 1. test files for most of the previously implemented language features, along with their expected outputs
 2. a Python script for automated testing that compiles and runs all the tests and matches the outputs with the expected outputs
 
 #### Comments
-This caught a bug that prevented the looping variable in for loop from being visible inside the loop, which was later fixed by Vedant Paranjape (maintainer of simpPRU).
+* This caught a bug that prevented the looping variable in for loop from being visible inside the loop, which was later fixed by Vedant Paranjape (maintainer of simpPRU).
+* Test coverage should be improved later.
 
+### 3. [Add support for hexadecimal ints, modulo and bitshift operators, and bitwise operators for arithmetic expressions](https://github.com/VedantParanjape/simpPRU/pull/15)
+#### Merged on July 25, 2021
+
+#### Things Added
+1. support for the modulo (%) operator
+2. support for octal (starting with 0) and hexadecimal (starting with 0x or 0X) integers
+3. made bitwise operators work on arithmetic expressions instead of only boolean expressions
+4. bitshift operators >> and << (left and right shifts) which work on integers
+5. tests for the above and updated documentation
+
+### 4. [Fix for control statements: break / continue can now only be called inside loops](https://github.com/VedantParanjape/simpPRU/pull/16)
+#### Merged on July 27, 2021
+
+#### Things Added
+1. fixes the issue where control statements could be called anywhere rather than inside loops only
+2. tests and updated documentation for the above
+
+#### Comments
+This ended up being a lot simpler than I thought, rather than an update to the grammar, this only required some keyword checking and simple bracket counting in the lexer.
+
+### 5. [Add the more flexible new for loop](https://github.com/VedantParanjape/simpPRU/pull/17)
+#### Merged on August 2, 2021
+
+#### Things Added
+1. a new for loop syntax with the range expression start: end: increment, here end can be smaller than start if increment is negative
+2. ability to skip start, which makes start zero by default, and the range expression looks like : end
+
+#### Comments
+Since it is not always possible to know whether start or end is smaller, this prints two for loops in the generated C code although only one of them run.
+
+### 6. [Add support for a char/uint8 data type that works with integers](https://github.com/VedantParanjape/simpPRU/pull/18)
+#### Merged on August 11, 2021
+
+#### Things Added
+1. a char/uint8 data type that can be initialized from either a character literal (single quoted character) or from an integer
+2. ability to use chars as parameters and return values of functions
+3. print and println functions were modified to add support for printing characters
+4. added unit tests and updated the documentation to mention chars
+
+#### Comments
+In this PR, print and println functions print chars as characters, however a later PR changes this to print the equivalent ascii value of the character instead.
+
+### 7. [Add support for C style static arrays](https://github.com/VedantParanjape/simpPRU/pull/19)
+#### Merged on August 19, 2021
+
+#### Things Added
+1. static arrays, where the size of array has to be specified during declaration
+2. indexing and modifying elements of an array (arrays are zero indexed)
+3. ability to use array elements as parameters and return values of functions
+4. initialising char arrays from string literals
+5. unit tests and documentation for arrays
+
+#### Comments
+Arrays themselves cannot be used as function parameters or return values yet since array lengths are not implicitly tied to arrays in C. A possible implementation of using arrays as function parameters with the length as a ghost parameter can be considered later.
+
+### 8. [New functions for sending bools, chars, and arrays to the host CPU using RPMSG](https://github.com/VedantParanjape/simpPRU/pull/20)
+#### Pull Request is open as of August 20, 2021 [update later when merged]
+
+#### Things Added
+1. send_int, send_char, send_bool functions to send integers, characters, and boolean variables to the host respectively
+2. send_message is kept as an alias of send_int to preserve backwars compatibility
+3. send_ints, send_chars, send_bools functions to send integer, character, and boolean arrays to the host respectively
+4. arrays are sent by converting them to space seperated strings
+5. updated documentation for rpmsg functions
+
+#### Comments
+This increases the complexity of the generated C code by quite a bit, the generated assembly file has to be examined later to see if the unused code is being eliminated by the compiler. If not, appropriate compiler flags have to be added.
+
+### 9. [Add support for calling return statements anywhere inside functions](https://github.com/VedantParanjape/simpPRU/pull/21)
+#### Pull Request is open as of August 20, 2021 [update later when merged]
+
+#### Things Added
+1. the language grammar has been updated to allow return statements anywhere in the function body rather than at the end only
+2. unit tests and documentation reflecting the change
+
+#### Comments
+Not enough error checking is there for this feature yet, it needs to be added before this PR is merged.
+
+### 10. [Adding support for the BeagleBone Blue](https://github.com/VedantParanjape/simpPRU/pull/22)
+#### Merged on August 19, 2021
+
+#### Things Added
+1. pinouts for the BeagleBone Blue in JSON format
+2. code for checking which BeagleBone simpPRU is running on has been updated to support the Blue
+
+#### Comments
+As I did not have a logic analyser or things like motors and servos during this summer, I could not test support for the IO pins of the Blue yet. As a result, the documentation has not been updated to include the pinouts for the Blue. This will be updated as soon as I test it properly.
