@@ -42,7 +42,7 @@ Developed during GSoC 2020, simpPRU is an intuitive, statically typed and compil
 I have divided the list of contributions according to the pull requests I have sent:
 
 ### 1. [add print functions and flags useful for debugging and running automated tests](https://github.com/VedantParanjape/simpPRU/pull/12)
-#### Merged on July 13th, 2021
+Merged on July 13th, 2021
 
 #### Things Added
 1. --preprocess flag that stops simpPRU after generating the intermediate C code (stored at /tmp/temp.c)
@@ -53,7 +53,7 @@ I have divided the list of contributions according to the pull requests I have s
 I have generalised the print functions in a later PR to enable them to print arithmetic or boolean expressions rather than only a single identifier
 
 ### 2. [add unit tests for all previously implemented features](https://github.com/VedantParanjape/simpPRU/pull/13)
-#### Merged on July 15, 2021
+Merged on July 15, 2021
 
 #### Things Added
 1. test files for most of the previously implemented language features, along with their expected outputs
@@ -64,7 +64,7 @@ I have generalised the print functions in a later PR to enable them to print ari
 * Test coverage should be improved later.
 
 ### 3. [Add support for hexadecimal ints, modulo and bitshift operators, and bitwise operators for arithmetic expressions](https://github.com/VedantParanjape/simpPRU/pull/15)
-#### Merged on July 25, 2021
+Merged on July 25, 2021
 
 #### Things Added
 1. support for the modulo (%) operator
@@ -74,7 +74,7 @@ I have generalised the print functions in a later PR to enable them to print ari
 5. tests for the above and updated documentation
 
 ### 4. [Fix for control statements: break / continue can now only be called inside loops](https://github.com/VedantParanjape/simpPRU/pull/16)
-#### Merged on July 27, 2021
+Merged on July 27, 2021
 
 #### Things Added
 1. fixes the issue where control statements could be called anywhere rather than inside loops only
@@ -84,7 +84,7 @@ I have generalised the print functions in a later PR to enable them to print ari
 This ended up being a lot simpler than I thought, rather than an update to the grammar, this only required some keyword checking and simple bracket counting in the lexer.
 
 ### 5. [Add the more flexible new for loop](https://github.com/VedantParanjape/simpPRU/pull/17)
-#### Merged on August 2, 2021
+Merged on August 2, 2021
 
 #### Things Added
 1. a new for loop syntax with the range expression start: end: increment, here end can be smaller than start if increment is negative
@@ -94,7 +94,7 @@ This ended up being a lot simpler than I thought, rather than an update to the g
 Since it is not always possible to know whether start or end is smaller, this prints two for loops in the generated C code although only one of them run.
 
 ### 6. [Add support for a char/uint8 data type that works with integers](https://github.com/VedantParanjape/simpPRU/pull/18)
-#### Merged on August 11, 2021
+Merged on August 11, 2021
 
 #### Things Added
 1. a char/uint8 data type that can be initialized from either a character literal (single quoted character) or from an integer
@@ -106,7 +106,7 @@ Since it is not always possible to know whether start or end is smaller, this pr
 In this PR, print and println functions print chars as characters, however a later PR changes this to print the equivalent ascii value of the character instead.
 
 ### 7. [Add support for C style static arrays](https://github.com/VedantParanjape/simpPRU/pull/19)
-#### Merged on August 19, 2021
+Merged on August 19, 2021
 
 #### Things Added
 1. static arrays, where the size of array has to be specified during declaration
@@ -119,7 +119,7 @@ In this PR, print and println functions print chars as characters, however a lat
 Arrays themselves cannot be used as function parameters or return values yet since array lengths are not implicitly tied to arrays in C. A possible implementation of using arrays as function parameters with the length as a ghost parameter can be considered later.
 
 ### 8. [New functions for sending bools, chars, and arrays to the host CPU using RPMSG](https://github.com/VedantParanjape/simpPRU/pull/20)
-#### Pull Request is open as of August 20, 2021 [update later when merged]
+Pull Request is open as of August 20, 2021 [update later when merged]
 
 #### Things Added
 1. send_int, send_char, send_bool functions to send integers, characters, and boolean variables to the host respectively
@@ -132,7 +132,7 @@ Arrays themselves cannot be used as function parameters or return values yet sin
 This increases the complexity of the generated C code by quite a bit, the generated assembly file has to be examined later to see if the unused code is being eliminated by the compiler. If not, appropriate compiler flags have to be added.
 
 ### 9. [Add support for calling return statements anywhere inside functions](https://github.com/VedantParanjape/simpPRU/pull/21)
-#### Pull Request is open as of August 20, 2021 [update later when merged]
+Pull Request is open as of August 20, 2021 [update later when merged]
 
 #### Things Added
 1. the language grammar has been updated to allow return statements anywhere in the function body rather than at the end only
@@ -142,7 +142,7 @@ This increases the complexity of the generated C code by quite a bit, the genera
 Not enough error checking is there for this feature yet, it needs to be added before this PR is merged.
 
 ### 10. [Adding support for the BeagleBone Blue](https://github.com/VedantParanjape/simpPRU/pull/22)
-#### Merged on August 19, 2021
+Merged on August 19, 2021
 
 #### Things Added
 1. pinouts for the BeagleBone Blue in JSON format
