@@ -153,11 +153,13 @@ As I did not have a logic analyser or things like motors and servos during this 
 
 ## Things to be implemented in the future
 
-[TBD]
+Apart from things mentioned in comments under my contributions, there are a few things that would be nice to haves and things I would like to implement after GSoC:
+- ability to use extra compiler flags while calling simppru, these flags get added while calling pru-gcc, helpful for setting optisation flags for example
+- support for using PWM using eCAP module: analog_write() and analog_read() functions
 
 ## Conclusion
 
-[TBD]
+[TBD - say that most goals have been accomplished, etc]
 
 ## Resources
 
