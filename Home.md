@@ -21,10 +21,15 @@ This will make the overall language more robust and complete, which will help be
 * Project Page: https://summerofcode.withgoogle.com/projects/#4991291718369280 [change this to link to archive later]
 * Progress log: https://forum.beagleboard.org/t/weekly-progress-report-thread-improvements-to-simppru/30120
 * Introductory Video: https://www.youtube.com/watch?v=-zZ57sqQPSY
-* Final Video: [Add Link Here]
 
 ## Table of Contents
-[add table after writing content]
+* What is the PRU?
+* What is simpPRU?
+* Brief Overview of Technical Stack of simpPRU
+* Contributions
+* Things to be implemented in the future
+* Conclusion
+* Resources
 
 ## What is the PRU?
 Texas Instruments’ Sitara AM335x and AM5729 processors are built of several CPUs, including two programmable real-time units (PRUs). These are 200MHz 32-bit microcontroller CPUs with a zero-depth pipeline and single-cycle access to a collection of pins and peripherals optimized for implementing software-defined peripherals. The PRUs don’t have pre-defined tasks in the system and are free from the Linux scheduler, so they are ideal for predictable low-latency tasks, a must-have feature for building quadcopters, 3D printers and balancing robots, just to name a few.
