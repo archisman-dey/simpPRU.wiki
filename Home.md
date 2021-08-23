@@ -27,11 +27,19 @@ This will make the overall language more robust and complete, which will help be
 * [What is simpPRU?](https://github.com/archisman-dey/simpPRU/wiki#what-is-simppru)
 * [Brief Overview of Technical Stack of simpPRU](https://github.com/archisman-dey/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
 * [Contributions](https://github.com/archisman-dey/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
-    * abcd
-    * efgh
-* Things to be implemented in the future
-* Conclusion
-* Resources
+    * [Print functions and flags for debugging and testing](https://github.com/archisman-dey/simpPRU/wiki#1-add-print-functions-and-flags-useful-for-debugging-and-running-automated-tests)
+    * [Unit tests for previously implemented features](https://github.com/archisman-dey/simpPRU/wiki#2-add-unit-tests-for-all-previously-implemented-features)
+    * [Hexadecimal integers, modulo and bitwise operators for arithmetic expressions](https://github.com/archisman-dey/simpPRU/wiki#3-add-support-for-hexadecimal-ints-modulo-and-bitshift-operators-and-bitwise-operators-for-arithmetic-expressions)
+    * [Calling break and continue only inside loops](https://github.com/archisman-dey/simpPRU/wiki#4-fix-for-control-statements-break--continue-can-now-only-be-called-inside-loops)
+    * [A more flexible for loop](https://github.com/archisman-dey/simpPRU/wiki#5-add-the-more-flexible-new-for-loop)
+    * [A char/uint8 data type](https://github.com/archisman-dey/simpPRU/wiki#6-add-support-for-a-charuint8-data-type-that-works-with-integers)
+    * [C style static arrays](https://github.com/archisman-dey/simpPRU/wiki#7-add-support-for-c-style-static-arrays)
+    * [New functions for sending bools, chars, and arrays through RPMSG](https://github.com/archisman-dey/simpPRU/wiki#8-new-functions-for-sending-bools-chars-and-arrays-to-the-host-cpu-using-rpmsg)
+    * [Return statements anywhere inside function](https://github.com/archisman-dey/simpPRU/wiki#9-add-support-for-calling-return-statements-anywhere-inside-functions)
+    * [Support for the BeagleBone Blue](https://github.com/archisman-dey/simpPRU/wiki#10-adding-support-for-the-beaglebone-blue)
+* [Things to be implemented in the future](https://github.com/archisman-dey/simpPRU/wiki#things-to-be-implemented-in-the-future)
+* [Conclusion](https://github.com/archisman-dey/simpPRU/wiki#conclusion)
+* [Resources](https://github.com/archisman-dey/simpPRU/wiki#resources)
 
 ## What is the PRU?
 Texas Instruments’ Sitara AM335x and AM5729 processors are built of several CPUs, including two programmable real-time units (PRUs). These are 200MHz 32-bit microcontroller CPUs with a zero-depth pipeline and single-cycle access to a collection of pins and peripherals optimized for implementing software-defined peripherals. The PRUs don’t have pre-defined tasks in the system and are free from the Linux scheduler, so they are ideal for predictable low-latency tasks, a must-have feature for building quadcopters, 3D printers and balancing robots, just to name a few.
