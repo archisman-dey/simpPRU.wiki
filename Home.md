@@ -56,7 +56,7 @@ Developed during GSoC 2020, simpPRU is an intuitive, statically typed and compil
 ## Contributions
 I have divided the list of contributions according to the pull requests I have sent:
 
-### 1. [add print functions and flags useful for debugging and running automated tests](https://github.com/VedantParanjape/simpPRU/pull/12)
+### 1. [Add print functions and flags useful for debugging and running automated tests](https://github.com/VedantParanjape/simpPRU/pull/12)
 Merged on July 13th, 2021
 
 #### Things Added
@@ -67,7 +67,7 @@ Merged on July 13th, 2021
 #### Comments
 I have generalised the print functions in a later PR to enable them to print arithmetic or boolean expressions rather than only a single identifier
 
-### 2. [add unit tests for all previously implemented features](https://github.com/VedantParanjape/simpPRU/pull/13)
+### 2. [Add unit tests for all previously implemented features](https://github.com/VedantParanjape/simpPRU/pull/13)
 Merged on July 15, 2021
 
 #### Things Added
