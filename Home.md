@@ -23,10 +23,12 @@ This will make the overall language more robust and complete, which will help be
 * Introductory Video: https://www.youtube.com/watch?v=-zZ57sqQPSY
 
 ## Table of Contents
-* What is the PRU?
-* What is simpPRU?
-* Brief Overview of Technical Stack of simpPRU
-* Contributions
+* [What is the PRU?](https://github.com/archisman-dey/simpPRU/wiki#what-is-the-pru)
+* [What is simpPRU?](https://github.com/archisman-dey/simpPRU/wiki#what-is-simppru)
+* [Brief Overview of Technical Stack of simpPRU](https://github.com/archisman-dey/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
+* [Contributions](https://github.com/archisman-dey/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
+    * abcd
+    * efgh
 * Things to be implemented in the future
 * Conclusion
 * Resources
