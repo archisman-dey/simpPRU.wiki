@@ -18,7 +18,7 @@ This will make the overall language more robust and complete, which will help be
 * Organization: BeagleBoard.org
 * Proposal Page: [Improvements to simpPRU on eLinux](https://elinux.org/BeagleBoard/GSoC/2021_Proposal/simpPRU_Improvements#Proposal_for_Improvements_to_simpPRU)
 * Code: https://github.com/VedantParanjape/simpPRU/pulls
-* Project Page: https://summerofcode.withgoogle.com/projects/#4991291718369280 [change this to link to archive later]
+* Project Page: https://summerofcode.withgoogle.com/projects/#4991291718369280
 * Progress log: https://forum.beagleboard.org/t/weekly-progress-report-thread-improvements-to-simppru/30120
 * Introductory Video: https://www.youtube.com/watch?v=-zZ57sqQPSY
 
@@ -131,10 +131,11 @@ Merged on August 19, 2021
 5. unit tests and documentation for arrays
 
 #### Comments
-Arrays themselves cannot be used as function parameters or return values yet since array lengths are not implicitly tied to arrays in C. A possible implementation of using arrays as function parameters with the length as a ghost parameter can be considered later.
+* Arrays themselves cannot be used as function parameters or return values yet since array lengths are not implicitly tied to arrays in C. A possible implementation of using arrays as function parameters with the length as a ghost parameter can be considered later.
+* Adding support for initializing integer and boolean arrays with a syntax similar to Python would be nice.
 
 ### 8. [New functions for sending bools, chars, and arrays to the host CPU using RPMSG](https://github.com/VedantParanjape/simpPRU/pull/20)
-Pull Request is open as of August 20, 2021 [update later when merged]
+Pull Request is open as of August 20, 2021
 
 #### Things Added
 1. send_int, send_char, send_bool functions to send integers, characters, and boolean variables to the host respectively
@@ -147,7 +148,7 @@ Pull Request is open as of August 20, 2021 [update later when merged]
 This increases the complexity of the generated C code by quite a bit, the generated assembly file has to be examined later to see if the unused code is being eliminated by the compiler. If not, appropriate compiler flags have to be added.
 
 ### 9. [Add support for calling return statements anywhere inside functions](https://github.com/VedantParanjape/simpPRU/pull/21)
-Pull Request is open as of August 20, 2021 [update later when merged]
+Pull Request is open as of August 20, 2021
 
 #### Things Added
 1. the language grammar has been updated to allow return statements anywhere in the function body rather than at the end only
@@ -171,11 +172,15 @@ As I did not have a logic analyser or things like motors and servos during this 
 Apart from things mentioned in comments under my contributions, there are a few things that would be nice to haves and things I would like to implement after GSoC:
 - ability to use extra compiler flags while calling simppru, these flags get added while calling pru-gcc, helpful for setting optisation flags for example
 - support for using PWM using eCAP module: analog_write() and analog_read() functions
+- indicator for PRU on/off state in simppru-console - [Issue #24](https://github.com/VedantParanjape/simpPRU/issues/24)
 
 ## Conclusion
 
-[TBD - say that most goals have been accomplished, etc]
+All the goals that were originally proposed have been completed to the best of my abilities (although some have not been merged yet). I have specified some things that can be improved in comments under my contributions topic, and some things that can be implemented in the future in the previous topic. I will be working on those things in the coming weeks to make simpPRU into a more complete platform.
+
+I am extremely grateful to my mentors Pratim and Abhishek for their help and support in the last two months, Vedant (creater and maintainer of simpPRU) for providing help and reviewing code, several other people in the community who have provided various inputs while I was making my proposal and during the coding period, and lastly to the community admins Cathy and Jason who made sure everything ran smoothly and everyone got their hardware on time. I am also thankful to Google for providing me the oppurtunity to work on this project during the summer, which helped me learn a lot and will also surely help in my career in the future.
 
 ## Resources
 
-[TBD]
+* Share internet between laptop and BeagleBoards: <https://gist.github.com/pdp7/d2711b5ff1fbb000240bd8337b859412>
+* Tutorial for writing a simple compiler from scratch: [Writing a simple compiler on my own](https://steemit.com/utopian-io/@drifter1/writing-a-simple-compiler-on-my-own-generating-code-for-assignments-part-1)
