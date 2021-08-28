@@ -14,7 +14,7 @@ This will make the overall language more robust and complete, which will help be
 
 ## Project Details
 * Name: Archisman Dey
-* Mentors: Abhishek Kumar, Pratim Ugale, Andrew Henderson
+* Mentors: Abhishek Kumar, Pratim Ugale, Andrew Henderson, Vedant Paranjape
 * Organization: BeagleBoard.org
 * Proposal Page: [Improvements to simpPRU on eLinux](https://elinux.org/BeagleBoard/GSoC/2021_Proposal/simpPRU_Improvements#Proposal_for_Improvements_to_simpPRU)
 * Code: https://github.com/VedantParanjape/simpPRU/pulls
